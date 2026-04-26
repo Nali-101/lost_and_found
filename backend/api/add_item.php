@@ -26,7 +26,7 @@ if (!empty($data->item_status) && !empty($data->title) && !empty($data->descript
     $query = "INSERT INTO items (item_status, title, description, contact_info) VALUES (:item_status, :title, :description, :contact_info)";
     $stmt = $pdo->prepare($query);
 
-    // Sanitize inputs
+    // Sanitize inputs to prevent malicious code
     $item_status = htmlspecialchars(strip_tags($data->item_status));
     $title = htmlspecialchars(strip_tags($data->title));
     $description = htmlspecialchars(strip_tags($data->description));

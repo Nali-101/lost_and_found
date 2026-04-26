@@ -1,0 +1,36 @@
+body {
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.item-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border-left: 5px solid transparent;
+}
+
+.item-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08) !important;
+}
+
+/* Color coding for individual cards injected by JS */
+.item-card.lost-card {
+    border-left-color: #dc3545; /* Bootstrap Danger Red */
+}
+
+.item-card.found-card {
+    border-left-color: #198754; /* Bootstrap Success Green */
+}
+
+.contact-badge {
+    background-color: #f8f9fa;
+    color: #495057;
+    font-size: 0.85rem;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px dashed #ced4da;
+    display: inline-block;
+    margin-top: 10px;
+}

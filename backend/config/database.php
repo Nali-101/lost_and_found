@@ -5,7 +5,7 @@
 $host = 'localhost';
 $db_name = 'lost_and_found';
 $username = 'root'; // Default XAMPP username
-$password = '';     // Default XAMPP password is empty
+$password = 'Nali_sangar12';     // Default XAMPP password is empty
 
 // Set up the PDO connection
 try {
